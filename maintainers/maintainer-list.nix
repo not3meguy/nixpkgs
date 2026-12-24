@@ -60,6 +60,13 @@
    documented at [CONTRIBUTING.md](https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#commit-conventions)
    file located in the root of the Nixpkgs repo.
 */
+  not3meguy = {
+    name = "Benjamin";
+    github = "not3meguy";
+    githubId = 351205219;
+    email = "notmeguy404@waifu.club";
+  };
+
 {
   # keep-sorted start case=no numeric=no block=yes
 
